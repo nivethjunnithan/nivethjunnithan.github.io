@@ -1,5 +1,7 @@
 # Niveth J Unnithan — Portfolio
 
+[View the live portfolio](https://nivethjunnithan.github.io/)
+
 A dark static portfolio. Open `index.html` locally, or serve this folder on GitHub Pages or any static host. No build, backend, external font calls, or API keys required.
 
 - `index.html`: portfolio, featured work, experience and maps
