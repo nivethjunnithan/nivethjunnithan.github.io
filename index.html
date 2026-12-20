@@ -1,98 +1,428 @@
 <!doctype html>
 <html lang="en">
+
 <head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#111411">
-<meta name="description" content="Niveth J Unnithan, full-stack software engineer and Digital Farming MSc student. Explore selected work in web engineering and computer vision.">
-<title>Niveth J Unnithan · Software Engineer</title>
-<link rel="icon" href="assets/mark.svg" type="image/svg+xml"><link rel="stylesheet" href="style.css"><script src="app.js" defer></script>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#101218">
+    <meta name="description"
+        content="Niveth J Unnithan, full-stack software engineer and Digital Farming MSc student. Explore selected work in web engineering and computer vision.">
+    <title>Niveth J Unnithan · Software Engineer</title>
+    <link rel="icon" href="assets/mark.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="style.css">
+    <script src="app.js" defer></script>
 </head>
+
 <body>
-<a class="skip" href="#main">Skip to content</a>
-<svg class="sprites" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><symbol id="i-pin" viewBox="0 0 24 24"><path d="M20 10c0 5-8 10-8 10s-8-5-8-10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.5"/></symbol><symbol id="i-mail" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m4 7 8 6 8-6"/></symbol><symbol id="i-code" viewBox="0 0 24 24"><path d="m8 6-6 6 6 6m8-12 6 6-6 6m-3-15-2 18"/></symbol><symbol id="i-search" viewBox="0 0 24 24"><circle cx="10" cy="10" r="6"/><path d="m15 15 5 5"/></symbol></svg>
-<header class="site-head"><div class="wrap nav">
-<a class="brand" href="#top" aria-label="Niveth, home"><img src="assets/mark.svg" width="36" height="36" alt=""><span>NIVETH <b>UNNITHAN</b></span></a>
-<nav aria-label="Main navigation"><a href="#work">Work</a><a href="#experience">Experience</a><a href="#about">About</a></nav>
-<a class="nav-contact" href="#contact">Get in touch</a>
-</div></header>
-<main id="main">
-<section class="hero wrap" id="top" aria-labelledby="hero-title">
-<div class="hero-copy"><p class="eyebrow location"><svg><use href="#i-pin"/></svg> Freising, Bavaria, Germany</p>
-<p class="intro">Hi, I’m Niveth J Unnithan.</p><h1 id="hero-title">Full-stack engineer.<br><em>Applied AI<br class="wide-only"> for farms.</em></h1>
-<p class="lede">I spent four years building enterprise web apps with React and Spring Boot. Now I’m putting that experience to work in digital farming, using computer vision to make sense of what farm cameras see.</p>
-<div class="actions"><a class="button primary" href="#work">Explore my projects</a><a class="button ghost" href="docs/Niveth-Unnithan-Resume.pdf" download>Download Resume (PDF)</a></div>
-</div>
-<figure class="hero-photo"><div class="photo-frame"><img src="assets/hero.webp" alt="Headshot of Niveth J Unnithan" width="750" height="1000" fetchpriority="high"><div aria-hidden="true" class="photo-shade"></div><span class="corner corner-tl" aria-hidden="true"></span><span class="corner corner-br" aria-hidden="true"></span></div><figcaption><span>NIVETH J. UNNITHAN</span><span>SOFTWARE ENGINEER</span></figcaption></figure>
-</section>
-<section class="wrap metric-grid" aria-label="Engineering at a glance">
-<div><strong>4<span>+</span></strong><span>Years in software engineering</span></div>
-<div><strong>30<span>+</span></strong><span>React components built and maintained</span></div>
-<div><strong>20</strong><span>REST APIs designed</span></div>
-<div><strong>100<span>+</span></strong><span>Production deployments supported</span></div>
-</section>
-<section class="section wrap" id="work" aria-labelledby="work-title">
-<div class="section-head"><div><p class="eyebrow">Selected work</p><h2 id="work-title">From prototype<br>to production.</h2></div><p>Work from my time at TCS, my Digital Farming master’s, and the projects I build on the side.</p></div>
-<article class="case flagship" id="cattle-details">
-<div class="case-body"><p class="eyebrow">Research project · Computer vision</p><h3>Cattle Vision</h3><p>Detecting and segmenting individual cattle in farm-camera footage, from overhead and side views. YOLO11 finds the animals, and SAM 2 produces a separate pixel mask for each one.</p>
-<div class="case-metric"><strong>87.8%</strong><span>mAP@50<br>on a custom livestock dataset</span></div><div class="cv-training"><h4>How I fine-tuned the models</h4><ol><li>Label cattle with boxes and masks</li><li>Fine-tune YOLO11 and SAM 2</li><li>Evaluate on held-out frames</li></ol></div>
-<ul class="tags"><li>PyTorch</li><li>YOLO11</li><li>SAM 2</li><li>Label Studio</li></ul>
-<div class="inline-links"><a href="https://github.com/nivethjunnithan/cattle-vision-finetuning">GitHub repository</a><a href="https://github.com/nivethjunnithan/cow-calf-detection-segmentation/tree/main/runs/detect/predict">View farm-camera detections</a></div></div>
-<figure class="cv-demo" aria-labelledby="cv-demo-title">
-<div class="cv-bar"><span class="eyebrow" id="cv-demo-title">Detection &amp; segmentation demo</span><div class="cv-controls" role="group" aria-label="Cattle Vision image layers" hidden>
-<button type="button" data-cv-layer="original" aria-pressed="false">Original</button><button type="button" data-cv-layer="box" aria-pressed="false">Box</button><button type="button" data-cv-layer="mask" aria-pressed="true">Mask + box</button>
-</div></div>
-<div class="cv-frame">
-<img class="cv-photo" src="assets/cattle-original.webp" alt="Original photograph of a Holstein cow standing in a field" width="1500" height="1002" loading="lazy">
-<img class="cv-layer" id="cv-mask" src="assets/cattle-mask.webp" alt="" width="1500" height="1002" loading="lazy">
-<img class="cv-layer" id="cv-box" src="assets/cattle-box.svg" alt="" width="1500" height="1002" loading="lazy">
-</div>
-<figcaption><div class="cv-key"><span><i class="key-box" aria-hidden="true"></i>Detection box</span><span><i class="key-mask" aria-hidden="true"></i>Segmentation mask</span></div>
-<p id="cv-layer-status" role="status" class="sr-only">Segmentation mask and detection box shown.</p>
-<p>Demo on a real photo using pretrained <a href="https://docs.ultralytics.com/models/yolo11/">YOLO11</a> and <a href="https://github.com/facebookresearch/sam2">SAM 2.1</a>, not a result from the project’s fine-tuned models. <a href="https://commons.wikimedia.org/wiki/File:Cow_female_black_white.jpg">Photo: Keith Weller / USDA</a> (public domain).</p></figcaption>
-</figure>
-</article>
-<div class="pair">
-<article class="case small" id="nexo-details"><figure class="visual nexo nexo-capture"><img src="assets/nexo-guide.webp" alt="Nexo’s live prototype showing a sample three-day guide for Munich, with dates, interests and mapped places" width="1090" height="525" loading="lazy"><figcaption>Live prototype · Sample Munich guide</figcaption></figure><div class="case-body"><p class="eyebrow">Personal project · Full-stack</p><h3>Nexo</h3><p>Pick a city, dates and interests, then get a day-by-day itinerary and local weather. Browse places on OpenStreetMap or open individual venues in Google Maps.</p><ul class="tags"><li>JavaScript</li><li>OpenStreetMap</li><li>PWA</li></ul><div class="inline-links"><a href="https://nexo-prototype.onrender.com/">Open prototype</a><a href="https://github.com/nivethjunnithan/nexo-prototype">GitHub repository</a></div></div></article>
-<article class="case small" id="singlepoint-details"><div class="visual platform"><img src="assets/platform.svg" alt="Diagram showing a React interface connected to Spring Boot services and automated tests" width="560" height="245" loading="lazy"></div><div class="case-body"><p class="eyebrow">Professional work · Enterprise</p><h3>U.S. Bank SinglePoint</h3><p>At TCS, I shipped React and Spring Boot features for U.S. Bank’s treasury platform. Karate contract tests helped reduce production API defects by 30%, while automated UI checks helped cut manual testing effort by 70%.</p><ul class="tags"><li>React</li><li>Java</li><li>Spring Boot</li><li>Karate</li></ul><div class="inline-links"><a href="https://www.usbank.com/corporate-and-commercial-banking/treasury-payment-solutions/treasury-management/singlepoint-portal.html">About SinglePoint</a></div></div></article>
-</div>
-<article class="case plant-feature" id="plant-doctor">
-<figure class="visual plant-cover"><img src="assets/plant-doctor.webp" alt="Green fern fronds from the Plant Doctor project’s original website artwork" width="1250" height="833" loading="lazy"><figcaption>Artwork from <a href="https://github.com/nivethjunnithan/Plant-Doctor/blob/master/static/leaf4.jpg">the original project</a></figcaption></figure>
-<div class="case-body"><p class="eyebrow">Earlier project · Computer vision</p><h3>Plant Doctor</h3><p>A plant leaf classifier built with Python, OpenCV and Keras, with a Flask interface for uploading an image and seeing the prediction. It was my first hands-on project connecting image processing to a web app.</p><ul class="tags"><li>Python</li><li>OpenCV</li><li>Keras</li><li>Flask</li></ul><div class="inline-links"><a href="https://github.com/nivethjunnithan/Plant-Doctor">Explore the repository</a></div></div>
-</article>
-</section>
-<section class="section wrap archive" id="archive" aria-labelledby="archive-title">
-<div class="section-head compact"><div><p class="eyebrow">Project archive</p><h2 id="archive-title">More things I’ve built.</h2></div><p>Other apps, experiments and coursework. Filter by topic or search by name or technology.</p></div>
-<div class="archive-tools" hidden><div class="filters" role="group" aria-label="Filter projects"><button data-filter="all" aria-pressed="true">All</button><button data-filter="ai" aria-pressed="false">AI &amp; data</button><button data-filter="web" aria-pressed="false">Web</button><button data-filter="mobile" aria-pressed="false">Mobile</button><button data-filter="systems" aria-pressed="false">Systems</button><button data-filter="coursework" aria-pressed="false">Coursework</button></div><label class="search"><svg><use href="#i-search"/></svg><span class="sr-only">Search projects</span><input type="search" id="project-search" placeholder="Search projects"></label></div>
-<p class="results" id="results" role="status" hidden></p><div id="project-list" class="project-grid"></div>
-<noscript><p>The interactive archive needs JavaScript. <a href="https://github.com/nivethjunnithan?tab=repositories">Browse all repositories on GitHub</a>.</p></noscript>
-<div class="archive-footer"><a class="button ghost" href="https://github.com/nivethjunnithan?tab=repositories">All repositories on GitHub</a></div>
-</section>
-<section class="section wrap" id="experience" aria-labelledby="experience-title">
-<div class="section-head"><div><p class="eyebrow">Experience &amp; education</p><h2 id="experience-title">Kerala to Bavaria.</h2></div><p>I grew as a software engineer in Kochi, then moved to Freising to study how software, robotics and AI can help on farms.</p></div>
-<div class="journey">
-<div class="timeline">
-<article><p class="eyebrow">Sep 2025 – Present</p><h3>M.Sc. Digital Farming</h3><p class="place">Hochschule Weihenstephan-Triesdorf · Freising, Germany</p><p>My focus is applied computer vision and agricultural data, with practical work in field robotics and machine learning.</p><a class="map-link" href="https://www.google.com/maps/search/?api=1&amp;query=Hochschule+Weihenstephan-Triesdorf+Campus+Weihenstephan+Freising"><svg><use href="#i-pin"/></svg> Campus Weihenstephan</a></article>
-<article id="tcs"><p class="eyebrow">Jul 2021 – Sep 2025</p><h3>Software Engineer</h3><p class="place">Tata Consultancy Services · Kochi, India</p><p>I worked in an agile team, taking features through design, development, code review, testing and release.</p><a class="map-link" href="https://www.google.com/maps/search/?api=1&amp;query=Tata+Consultancy+Services+Kochi+Kerala"><svg><use href="#i-pin"/></svg> TCS in Kochi</a></article>
-<article><p class="eyebrow">Aug 2017 – Aug 2021</p><h3>B.Tech. Computer Science &amp; Engineering</h3><p class="place">Government Engineering College Idukki · Painavu, India</p><p>Computer science fundamentals, mobile and web projects, and a first foray into machine learning with Plant Doctor.</p><a class="map-link" href="https://www.google.com/maps/search/?api=1&amp;query=Government+Engineering+College+Idukki+Painavu"><svg><use href="#i-pin"/></svg> GEC Idukki campus</a></article>
-</div>
-<aside class="map-panel" aria-labelledby="map-title"><div class="map-head"><p class="eyebrow">Places behind the work</p><h3 id="map-title">On the map</h3></div>
-<div class="map-buttons" role="group" aria-label="Map region" hidden><button data-region="bavaria" aria-pressed="true">Bavaria</button><button data-region="kerala" aria-pressed="false">Kerala</button></div>
-<figure id="bavaria"><img src="assets/bavaria.svg" width="560" height="414" loading="lazy" alt="Full state outline of Bavaria, Germany, with Freising and Munich marked"><figcaption class="state-places">
-<a href="https://www.google.com/maps/search/?api=1&amp;query=Freising+Bavaria+Germany"><strong>Freising</strong><span>Current base</span></a>
-<a href="https://www.google.com/maps/search/?api=1&amp;query=Munich+Bavaria+Germany"><strong>Munich</strong><span>Nearby city</span></a>
-</figcaption></figure>
-<figure id="kerala" hidden><img src="assets/kerala.svg" width="560" height="414" loading="lazy" alt="Full state outline of Kerala, India, marking hometown Mavelikara, former work city Kochi and college campus at Painavu"><figcaption class="state-places">
-<a href="https://www.google.com/maps/search/?api=1&amp;query=Mavelikara+Alappuzha+Kerala"><strong>Mavelikara</strong><span>Hometown</span></a>
-<a href="https://www.google.com/maps/search/?api=1&amp;query=Kochi+Kerala"><strong>Kochi</strong><span>Former work city</span></a>
-<a href="https://www.google.com/maps/search/?api=1&amp;query=Government+Engineering+College+Idukki+Painavu"><strong>Painavu</strong><span>College campus</span></a>
-</figcaption></figure>
-</aside>
-</div>
-</section>
-<section class="section wrap about" id="about" aria-labelledby="about-title">
-<figure class="about-photo"><img src="assets/personal.webp" alt="Niveth standing outside a stone building" width="740" height="920" loading="lazy"></figure>
-<div><p class="eyebrow">A bit about me</p><h2 id="about-title">Outside the code.</h2><p>I’m from Mavelikara, Kerala, and now live in Freising. Outside work and study, I’m usually reading, listening to music, or following FC Barcelona.</p><p>I speak Malayalam and English and I’m learning German. I’m always up for talking about practical AI, open source, or a good book.</p><div class="skill-lines"><section><h3>Web engineering</h3><p>React, JavaScript, Spring Boot, Java, REST, SQL</p></section><section><h3>Applied AI</h3><p>Python, PyTorch, YOLO, SAM 2, OpenCV</p></section><section><h3>Quality &amp; delivery</h3><p>Playwright, axe, Karate, Jenkins, Azure Fundamentals</p></section></div></div>
-</section>
-<section class="wrap contact" id="contact" aria-labelledby="contact-title"><div><p class="eyebrow">Contact</p><h2 id="contact-title">Let’s work together.</h2><p>I’m open to full-stack engineering roles and collaborations in applied AI, in Germany or remotely.</p></div><div class="actions"><a class="button primary" href="mailto:nivethunnithan@gmail.com"><svg><use href="#i-mail"/></svg> Email me</a><a class="button ghost" href="https://www.linkedin.com/in/nivethjunnithan/">LinkedIn</a></div></section>
-</main>
-<footer class="wrap site-foot"><a class="brand" href="#top"><img src="assets/mark.svg" width="34" height="34" alt=""><span>NIVETH <b>UNNITHAN</b></span></a><nav aria-label="Social profiles"><a href="https://github.com/nivethjunnithan">GitHub</a><a href="https://www.linkedin.com/in/nivethjunnithan/">LinkedIn</a><a href="https://www.instagram.com/_niveth.j.unnithan_/">Instagram</a><a href="resume.html">Resume</a><a href="docs/Niveth-Unnithan-Resume.pdf" download>Download PDF</a></nav><span>Freising, Germany</span></footer>
-</body></html>
+    <a class="skip" href="#main">Skip to content</a>
+    <svg class="sprites" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+        <symbol id="i-pin" viewBox="0 0 24 24">
+            <path d="M20 10c0 5-8 10-8 10s-8-5-8-10a8 8 0 1 1 16 0Z" />
+            <circle cx="12" cy="10" r="2.5" />
+        </symbol>
+        <symbol id="i-mail" viewBox="0 0 24 24">
+            <rect x="3" y="5" width="18" height="14" rx="2" />
+            <path d="m4 7 8 6 8-6" />
+        </symbol>
+        <symbol id="i-code" viewBox="0 0 24 24">
+            <path d="m8 6-6 6 6 6m8-12 6 6-6 6m-3-15-2 18" />
+        </symbol>
+        <symbol id="i-search" viewBox="0 0 24 24">
+            <circle cx="10" cy="10" r="6" />
+            <path d="m15 15 5 5" />
+        </symbol>
+    </svg>
+    <header class="site-head">
+        <div class="wrap nav">
+            <a class="brand" href="#top" aria-label="Niveth, home"><img src="assets/mark.svg" width="36" height="36"
+                    alt=""><span>Niveth <b>Unnithan</b></span></a>
+            <nav aria-label="Main navigation"><a href="#work">Work</a><a href="#experience">Experience</a><a
+                    href="#about">About</a></nav>
+            <a class="nav-contact" href="#contact">Get in touch</a>
+        </div>
+    </header>
+    <main id="main">
+        <section class="hero wrap" id="top" aria-labelledby="hero-title">
+            <div class="hero-copy">
+                <p class="eyebrow location"><svg>
+                        <use href="#i-pin" />
+                    </svg> Freising, Bavaria, Germany</p>
+                <p class="intro">Hi, I’m Niveth J Unnithan.</p>
+                <h1 id="hero-title">Software engineering.<br><span>Applied AI for farms.</span></h1>
+                <p class="lede">I spent four years building enterprise web apps with React and Spring Boot. Now I’m
+                    putting that experience to work in digital farming, using computer vision to make sense of what farm
+                    cameras see.</p>
+                <div class="actions"><a class="button primary" href="#work">Explore my projects</a><a
+                        class="button ghost" href="docs/Niveth-Unnithan-Resume.pdf" download>Download Resume (PDF)</a>
+                </div>
+            </div>
+            <figure class="hero-photo">
+                <div class="photo-frame"><img src="assets/hero.webp"
+                        alt="Portrait of Niveth J. Unnithan against a yellow wall" width="936" height="900"
+                        fetchpriority="high"></div>
+                <figcaption><span>Niveth J. Unnithan</span><span>Software engineer</span></figcaption>
+            </figure>
+        </section>
+        <section class="wrap metric-grid" aria-label="Engineering at a glance">
+            <div><strong>4<span>+</span></strong><span>Years in software engineering</span></div>
+            <div><strong>30<span>+</span></strong><span>React components built and maintained</span></div>
+            <div><strong>20</strong><span>REST APIs designed</span></div>
+            <div><strong>100<span>+</span></strong><span>Production deployments supported</span></div>
+        </section>
+        <section class="section wrap" id="work" aria-labelledby="work-title">
+            <div class="section-head">
+                <div>
+                    <p class="eyebrow">Selected work</p>
+                    <h2 id="work-title">From prototype to production.</h2>
+                </div>
+                <p>Work from my time at TCS, my Digital Farming master’s, and the projects I build on the side.</p>
+            </div>
+            <article class="case flagship" id="cattle-details">
+                <div class="case-body">
+                    <p class="eyebrow">Research project · Computer vision</p>
+                    <h3>Cattle Vision</h3>
+                    <p>Detecting and segmenting individual cattle in farm-camera footage, from overhead and side views.
+                        YOLO11 finds the animals, and SAM 2 produces a separate pixel mask for each one.</p>
+                    <div class="case-metric"><strong>87.8%</strong><span>mAP@50<br>on a custom livestock dataset</span>
+                    </div>
+                    <div class="cv-training">
+                        <h4>How I fine-tuned the models</h4>
+                        <ol>
+                            <li>Label cattle with boxes and masks</li>
+                            <li>Fine-tune YOLO11 and SAM 2</li>
+                            <li>Evaluate on held-out frames</li>
+                        </ol>
+                    </div>
+                    <ul class="tags">
+                        <li>PyTorch</li>
+                        <li>YOLO11</li>
+                        <li>SAM 2</li>
+                        <li>Label Studio</li>
+                    </ul>
+                    <div class="inline-links"><a
+                            href="https://github.com/nivethjunnithan/cattle-vision-finetuning">GitHub repository</a><a
+                            href="https://github.com/nivethjunnithan/cow-calf-detection-segmentation/tree/main/runs/detect/predict">View
+                            farm-camera detections</a></div>
+                </div>
+                <figure class="cv-demo" aria-labelledby="cv-demo-title">
+                    <div class="cv-bar"><span class="eyebrow" id="cv-demo-title">Detection &amp; segmentation
+                            demo</span>
+                        <div class="cv-controls" role="group" aria-label="Cattle Vision image layers" hidden>
+                            <button type="button" data-cv-layer="original" aria-pressed="false">Original</button><button
+                                type="button" data-cv-layer="box" aria-pressed="false">Boxes</button><button
+                                type="button" data-cv-layer="mask" aria-pressed="true">Masks + boxes</button>
+                        </div>
+                    </div>
+                    <div class="cv-frame">
+                        <img class="cv-photo" src="assets/cattle-original.webp"
+                            alt="Original photograph of a brown cow standing beside her calf in a pasture" width="1500"
+                            height="1074" loading="lazy">
+                        <img class="cv-layer" id="cv-mask" src="assets/cattle-mask.webp" alt="" width="1500"
+                            height="1074" loading="lazy">
+                        <img class="cv-layer" id="cv-box" src="assets/cattle-box.svg" alt="" width="1500" height="1074"
+                            loading="lazy">
+                    </div>
+                    <figcaption>
+                        <div class="cv-key"><span><i class="key-cow" aria-hidden="true"></i>Cow</span><span><i
+                                    class="key-calf" aria-hidden="true"></i>Calf</span></div>
+                        <p id="cv-layer-status" role="status" class="sr-only">Two distinct segmentation masks and
+                            bounding boxes shown.</p>
+                        <p>Pretrained <a href="https://docs.ultralytics.com/models/yolo11/">YOLO11</a> boxes and <a
+                                href="https://github.com/facebookresearch/sam2">SAM 2.1</a> instance masks. The scores
+                            are YOLO’s confidence for each cattle detection. Cow and calf labels were added by hand;
+                            this is not a result from the fine-tuned models. <a
+                                href="https://commons.wikimedia.org/wiki/File:Cow_with_calf.jpg">Photo: Scott Bauer /
+                                USDA ARS</a> (public domain).</p>
+                    </figcaption>
+                </figure>
+            </article>
+            <div class="compact-projects">
+                <article class="case small" id="singlepoint-details">
+                    <div class="visual platform platform-preview"><img src="assets/platform.svg"
+                            alt="Diagram showing a React interface connected to Spring Boot services and automated tests"
+                            width="560" height="245" loading="lazy"></div>
+                    <div class="case-body">
+                        <p class="eyebrow">Professional work · Enterprise</p>
+                        <h3>U.S. Bank SinglePoint</h3>
+                        <p>I built React and Spring Boot features for U.S. Bank’s treasury platform at TCS. Contract
+                            tests cut production API defects by 30%, and UI automation cut manual testing by 70%.</p>
+                        <ul class="tags">
+                            <li>React</li>
+                            <li>Java</li>
+                            <li>Spring Boot</li>
+                            <li>Karate</li>
+                        </ul>
+                        <div class="inline-links"><a
+                                href="https://www.usbank.com/corporate-and-commercial-banking/treasury-payment-solutions/treasury-management/singlepoint-portal.html">About
+                                SinglePoint</a></div>
+                    </div>
+                </article>
+                <article class="case small" id="nexo-details">
+                    <div class="nexo-preview">
+                        <div class="nexo-bar"><span class="eyebrow">Munich demo</span>
+                            <div class="cv-controls" role="group" aria-label="Nexo preview views" hidden><button
+                                    type="button" data-nexo-view="plan" aria-pressed="true"
+                                    aria-controls="nexo-plan">Plan</button><button type="button" data-nexo-view="places"
+                                    aria-pressed="false" aria-controls="nexo-places">Places</button><button
+                                    type="button" data-nexo-view="weather" aria-pressed="false"
+                                    aria-controls="nexo-weather">Weather</button></div>
+                        </div>
+                        <div class="nexo-stage">
+                            <figure id="nexo-plan"><img src="assets/nexo-guide.webp"
+                                    alt="Nexo prototype screenshot of a three-day Munich itinerary for museums, Bavarian food and a relaxed pace"
+                                    width="1090" height="525" loading="lazy"></figure>
+                            <div id="nexo-places" class="nexo-detail" hidden>
+                                <p><strong>Explore Munich</strong><br>The prototype maps sights, parks and food stops.
+                                    Try these Munich examples:</p>
+                                <div><a href="https://www.openstreetmap.org/#map=13/48.1374/11.5755">City map</a><a
+                                        href="https://www.google.com/maps/search/?api=1&amp;query=Marienplatz+Munich">Marienplatz</a><a
+                                        href="https://www.google.com/maps/search/?api=1&amp;query=Deutsches+Museum+Munich">Deutsches
+                                        Museum</a></div>
+                            </div>
+                            <div id="nexo-weather" class="nexo-detail" hidden>
+                                <p><strong>Weather for your dates</strong><br>Nexo uses Open-Meteo for daily and hourly
+                                    forecasts. Open the prototype and pick dates for live results.</p>
+                                <div><a href="https://nexo-prototype.onrender.com/">Check in Nexo</a></div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="case-body">
+                        <p class="eyebrow">Personal project · Full-stack</p>
+                        <h3>Nexo</h3>
+                        <p>Pick a city, dates and interests to get a day-by-day itinerary with local weather and places
+                            you can open on a map.</p>
+                        <ul class="tags">
+                            <li>JavaScript</li>
+                            <li>OpenStreetMap</li>
+                            <li>PWA</li>
+                        </ul>
+                        <div class="inline-links"><a href="https://nexo-prototype.onrender.com/">Open prototype</a><a
+                                href="https://github.com/nivethjunnithan/nexo-prototype">GitHub repository</a></div>
+                    </div>
+                </article>
+                <article class="case small plant-compact" id="plant-doctor">
+                    <figure class="visual plant-cover"><img src="assets/plant-doctor.webp" alt="Green fern fronds"
+                            width="1250" height="833" loading="lazy"></figure>
+                    <div class="case-body">
+                        <p class="eyebrow">Earlier project · Computer vision</p>
+                        <h3>Plant Doctor</h3>
+                        <p>Upload a leaf photo and see the classifier’s prediction in Flask. My first project connecting
+                            computer vision to a web app.</p>
+                        <ul class="tags">
+                            <li>Python</li>
+                            <li>OpenCV</li>
+                            <li>Keras</li>
+                            <li>Flask</li>
+                        </ul>
+                        <div class="inline-links"><a href="https://github.com/nivethjunnithan/Plant-Doctor">Explore the
+                                repository</a></div>
+                    </div>
+                </article>
+                <article class="case small" id="javascript-playground">
+                    <div class="visual platform platform-preview js-preview">
+                        <div class="snake-demo" aria-labelledby="snake-title">
+                            <div class="snake-head">
+                                <h4 id="snake-title">Neon Snake</h4><span class="snake-score">Score <strong
+                                        id="snake-score">0</strong></span><button type="button" class="snake-start"
+                                    hidden>Play</button>
+                            </div>
+                            <div class="snake-stage">
+                                <svg class="snake-board" viewBox="0 0 170 102" role="img"
+                                    aria-label="Snake board; use the arrow keys or direction buttons to steer">
+                                    <defs>
+                                        <pattern id="snake-grid" width="17" height="17" patternUnits="userSpaceOnUse">
+                                            <path d="M17 0H0V17" fill="none" stroke="#394361" stroke-width="1" />
+                                        </pattern>
+                                    </defs>
+                                    <rect width="170" height="102" fill="#14182b" />
+                                    <rect width="170" height="102" fill="url(#snake-grid)" />
+                                    <g class="snake-pieces">
+                                        <rect class="snake-body" x="19" y="53" width="13" height="13" rx="3" />
+                                        <rect class="snake-body" x="36" y="53" width="13" height="13" rx="3" />
+                                        <rect class="snake-front" x="53" y="53" width="13" height="13" rx="3" />
+                                        <circle class="snake-food" cx="127.5" cy="59.5" r="6" />
+                                    </g>
+                                </svg>
+                                <div class="snake-controls" role="group" aria-label="Steer the snake" hidden>
+                                    <button type="button" data-snake-dir="Up" aria-label="Move up">↑</button><button
+                                        type="button" data-snake-dir="Left" aria-label="Move left">←</button><button
+                                        type="button" data-snake-dir="Down" aria-label="Move down">↓</button><button
+                                        type="button" data-snake-dir="Right" aria-label="Move right">→</button>
+                                </div>
+                            </div>
+                            <p id="snake-status" role="status">Catch the pink dots. Avoid the edges.</p>
+                            <noscript>
+                                <p>Enable JavaScript to play.</p>
+                            </noscript>
+                        </div>
+                    </div>
+                    <div class="case-body">
+                        <p class="eyebrow">Project collection · Front-end</p>
+                        <h3>Vanilla JS Playground</h3>
+                        <p>40 framework-free mini-apps, from a Markdown maker and expense tracker to browser games. Try
+                            Neon Snake right here, with keyboard or touch controls.</p>
+                        <ul class="tags">
+                            <li>JavaScript</li>
+                            <li>HTML</li>
+                            <li>CSS</li>
+                        </ul>
+                        <div class="inline-links"><a
+                                href="https://github.com/nivethjunnithan/Javascript-Applications">Browse the collection
+                                on GitHub</a></div>
+                    </div>
+                </article>
+            </div>
+        </section>
+        <section class="section wrap archive" id="archive" aria-labelledby="archive-title">
+            <div class="section-head compact">
+                <div>
+                    <p class="eyebrow">Project archive</p>
+                    <h2 id="archive-title">More things I’ve built.</h2>
+                </div>
+                <p>Other apps, experiments and coursework. Filter by topic or search by name or technology.</p>
+            </div>
+            <div class="archive-tools" hidden>
+                <div class="filters" role="group" aria-label="Filter projects"><button data-filter="all"
+                        aria-pressed="true">All</button><button data-filter="ai" aria-pressed="false">AI &amp;
+                        data</button><button data-filter="web" aria-pressed="false">Web</button><button
+                        data-filter="mobile" aria-pressed="false">Mobile</button><button data-filter="systems"
+                        aria-pressed="false">Systems</button><button data-filter="coursework"
+                        aria-pressed="false">Coursework</button></div><label class="search"><svg>
+                        <use href="#i-search" />
+                    </svg><span class="sr-only">Search projects</span><input type="search" id="project-search"
+                        placeholder="Search projects"></label>
+            </div>
+            <p class="results" id="results" role="status" hidden></p>
+            <div id="project-list" class="project-grid"></div>
+            <noscript>
+                <p>The interactive archive needs JavaScript. <a
+                        href="https://github.com/nivethjunnithan?tab=repositories">Browse all repositories on
+                        GitHub</a>.</p>
+            </noscript>
+            <div class="archive-footer"><a class="button ghost"
+                    href="https://github.com/nivethjunnithan?tab=repositories">All repositories on GitHub</a></div>
+        </section>
+        <section class="section wrap" id="experience" aria-labelledby="experience-title">
+            <div class="section-head">
+                <div>
+                    <p class="eyebrow">Experience &amp; education</p>
+                    <h2 id="experience-title">Kerala to Bavaria.</h2>
+                </div>
+                <p>I grew as a software engineer in Kochi, then moved to Freising to study how software, robotics and AI
+                    can help on farms.</p>
+            </div>
+            <div class="journey">
+                <div class="timeline">
+                    <article>
+                        <p class="eyebrow">Sep 2025 – Present</p>
+                        <h3>M.Sc. Digital Farming</h3>
+                        <p class="place">Hochschule Weihenstephan-Triesdorf · Freising, Germany</p>
+                        <p>My focus is applied computer vision and agricultural data, with practical work in field
+                            robotics and machine learning.</p><a class="map-link"
+                            href="https://www.google.com/maps/search/?api=1&amp;query=Hochschule+Weihenstephan-Triesdorf+Campus+Weihenstephan+Freising"><svg>
+                                <use href="#i-pin" />
+                            </svg> Campus Weihenstephan</a>
+                    </article>
+                    <article id="tcs">
+                        <p class="eyebrow">Jul 2021 – Sep 2025</p>
+                        <h3>Software Engineer</h3>
+                        <p class="place">Tata Consultancy Services · Kochi, India</p>
+                        <p>I worked in an agile team, taking features through design, development, code review, testing
+                            and release.</p><a class="map-link"
+                            href="https://www.google.com/maps/search/?api=1&amp;query=Tata+Consultancy+Services+Kochi+Kerala"><svg>
+                                <use href="#i-pin" />
+                            </svg> TCS in Kochi</a>
+                    </article>
+                    <article>
+                        <p class="eyebrow">Aug 2017 – Aug 2021</p>
+                        <h3>B.Tech. Computer Science &amp; Engineering</h3>
+                        <p class="place">Government Engineering College Idukki · Painavu, India</p>
+                        <p>Computer science fundamentals, mobile and web projects, and a first foray into machine
+                            learning with Plant Doctor.</p><a class="map-link"
+                            href="https://www.google.com/maps/search/?api=1&amp;query=Government+Engineering+College+Idukki+Painavu"><svg>
+                                <use href="#i-pin" />
+                            </svg> GEC Idukki campus</a>
+                    </article>
+                </div>
+                <aside class="map-panel" aria-labelledby="map-title">
+                    <div class="map-head">
+                        <p class="eyebrow">Places behind the work</p>
+                        <h3 id="map-title">On the map</h3>
+                    </div>
+                    <div class="map-buttons" role="group" aria-label="Map region" hidden><button data-region="bavaria"
+                            aria-pressed="true">Bavaria</button><button data-region="kerala"
+                            aria-pressed="false">Kerala</button></div>
+                    <figure id="bavaria"><img src="assets/bavaria.svg" width="560" height="414" loading="lazy"
+                            alt="Full state outline of Bavaria, Germany, connecting Freising and Munich">
+                        <figcaption class="state-places">
+                            <a href="https://www.google.com/maps/search/?api=1&amp;query=Freising+Bavaria+Germany"><strong>Freising</strong><span>Current
+                                    base</span></a>
+                            <a href="https://www.google.com/maps/search/?api=1&amp;query=Munich+Bavaria+Germany"><strong>Munich</strong><span>Nearby
+                                    city</span></a>
+                        </figcaption>
+                    </figure>
+                    <figure id="kerala" hidden><img src="assets/kerala.svg" width="560" height="414" loading="lazy"
+                            alt="Full state outline of Kerala, India, connecting hometown Mavelikara, former work city Kochi and college campus at Painavu">
+                        <figcaption class="state-places">
+                            <a
+                                href="https://www.google.com/maps/search/?api=1&amp;query=Mavelikara+Alappuzha+Kerala"><strong>Mavelikara</strong><span>Hometown</span></a>
+                            <a href="https://www.google.com/maps/search/?api=1&amp;query=Kochi+Kerala"><strong>Kochi</strong><span>Former
+                                    work city</span></a>
+                            <a
+                                href="https://www.google.com/maps/search/?api=1&amp;query=Government+Engineering+College+Idukki+Painavu"><strong>Painavu</strong><span>College
+                                    campus</span></a>
+                        </figcaption>
+                    </figure>
+                    <p class="map-note"><span aria-hidden="true"></span> Lines connect places, not driving routes.</p>
+                </aside>
+            </div>
+        </section>
+        <section class="section wrap about" id="about" aria-labelledby="about-title">
+            <figure class="about-photo"><img src="assets/personal.webp" alt="Niveth standing outside a stone building"
+                    width="760" height="1014" loading="lazy"></figure>
+            <div>
+                <p class="eyebrow">A bit about me</p>
+                <h2 id="about-title">Outside the code.</h2>
+                <p>I’m from Mavelikara, Kerala, and now live in Freising. Outside work and study, I’m usually reading,
+                    listening to music, or following FC Barcelona.</p>
+                <p>I speak Malayalam and English and I’m learning German. I’m always up for talking about practical AI,
+                    open source, or a good book.</p>
+                <div class="skill-lines">
+                    <section>
+                        <h3>Web engineering</h3>
+                        <p>React, JavaScript, Spring Boot, Java, REST, SQL</p>
+                    </section>
+                    <section>
+                        <h3>Applied AI</h3>
+                        <p>Python, PyTorch, YOLO, SAM 2, OpenCV</p>
+                    </section>
+                    <section>
+                        <h3>Quality &amp; delivery</h3>
+                        <p>Playwright, axe, Karate, Jenkins, Azure Fundamentals</p>
+                    </section>
+                </div>
+            </div>
+        </section>
+        <section class="wrap contact" id="contact" aria-labelledby="contact-title">
+            <div>
+                <p class="eyebrow">Contact</p>
+                <h2 id="contact-title">Let’s work together.</h2>
+                <p>I’m open to full-stack engineering roles and collaborations in applied AI, in Germany or remotely.
+                </p>
+            </div>
+            <div class="actions"><a class="button primary" href="mailto:nivethunnithan@gmail.com"><svg>
+                        <use href="#i-mail" />
+                    </svg> Email me</a><a class="button ghost"
+                    href="https://www.linkedin.com/in/nivethjunnithan/">LinkedIn</a></div>
+        </section>
+    </main>
+    <footer class="wrap site-foot"><a class="brand" href="#top"><img src="assets/mark.svg" width="34" height="34"
+                alt=""><span>Niveth <b>Unnithan</b></span></a>
+        <nav aria-label="Social profiles"><a href="https://github.com/nivethjunnithan">GitHub</a><a
+                href="https://www.linkedin.com/in/nivethjunnithan/">LinkedIn</a><a
+                href="https://www.instagram.com/_niveth.j.unnithan_/">Instagram</a><a href="resume.html">Resume</a><a
+                href="docs/Niveth-Unnithan-Resume.pdf" download>Download PDF</a></nav><span>Freising, Germany</span>
+    </footer>
+</body>
+
+</html>

@@ -1,6 +1,1 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1500 1002">
-<rect x="283" y="121" width="986" height="653" rx="8" fill="none" stroke="#161c0e" stroke-width="10"/>
-<rect x="283" y="121" width="986" height="653" rx="8" fill="none" stroke="#e2fa8c" stroke-width="6"/>
-<rect x="283" y="78" width="206" height="40" rx="7" fill="#e2fa8c"/>
-<text x="296" y="106" font-family="monospace" font-size="25" font-weight="bold" fill="#182016">COW · 92%</text>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1500 1074"><title>Separate cow and calf bounding boxes</title><rect x="304" y="264" width="693" height="637" rx="7" fill="none" stroke="#151b29" stroke-width="10" stroke-opacity=".68"/><rect x="304" y="264" width="693" height="637" rx="7" fill="none" stroke="#64f5c7" stroke-width="5"/><rect x="301" y="215" width="173" height="43" rx="8" fill="#64f5c7"/><text x="387" y="244" text-anchor="middle" fill="#141b25" font-size="29" font-family="system-ui,sans-serif" font-weight="700">Cow · 94%</text><rect x="818" y="562" width="336" height="364" rx="7" fill="none" stroke="#151b29" stroke-width="10" stroke-opacity=".68"/><rect x="818" y="562" width="336" height="364" rx="7" fill="none" stroke="#9eb5ff" stroke-width="5"/><rect x="815" y="513" width="173" height="43" rx="8" fill="#9eb5ff"/><text x="901" y="542" text-anchor="middle" fill="#141b25" font-size="29" font-family="system-ui,sans-serif" font-weight="700">Calf · 91%</text></svg>

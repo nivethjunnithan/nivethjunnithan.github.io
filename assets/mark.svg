@@ -1,1 +1,16 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48"><rect x="1" y="1" width="46" height="46" rx="11" fill="#d3ef76"/><path d="M14 33V15h2l16 18h2V15M19 15l15 17" fill="none" stroke="#171b13" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+ <defs>
+  <linearGradient id="field" x1="0" y1="0" x2="1" y2="1">
+   <stop stop-color="#b1f1dc"/><stop offset="1" stop-color="#b5c8ff"/>
+  </linearGradient>
+  <linearGradient id="tile" x1="0" y1="0" x2="1" y2="1">
+   <stop stop-color="#26354a"/><stop offset="1" stop-color="#131a2c"/>
+  </linearGradient>
+ </defs>
+ <rect x="1" y="1" width="62" height="62" rx="17" fill="url(#tile)" stroke="#7595b4" stroke-width="1.5"/>
+ <g stroke="url(#field)" stroke-width="3.3" stroke-linecap="round" stroke-linejoin="round" fill="none">
+  <path d="M25 14h-7a4 4 0 0 0-4 4v7m25-11h7a4 4 0 0 1 4 4v7M14 39v7a4 4 0 0 0 4 4h7m14 0h7a4 4 0 0 0 4-4v-7"/>
+  <path d="M21 39c5-7 12-10 22-10M26 44c4-5 9-7 15-8"/>
+ </g>
+ <circle cx="27" cy="25" r="3" fill="#b9f1dc"/>
+</svg>
